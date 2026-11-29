@@ -175,7 +175,7 @@ hl.config({
 
 		touchpad = {
 			natural_scroll = false,
-			scroll_factor = 0.97,
+			scroll_factor = 0.35,
 			disable_while_typing = false,
 			middle_button_emulation = true,
 		},
